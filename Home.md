@@ -34,9 +34,9 @@ Tras haber pedido los nombres a los usuarios, aparece el menú del programa. És
 
 ![](https://github.com/aigora/twQ103_1920-twq103-burgoboy/blob/master/3.jpeg)
 
-Veamos el siguiente caso para el juego del TIC-TAC-TOE (tres en raya).
+Veamos el siguiente caso para el juego del TIC-TAC-TOE (tres en raya). Al escoger el juego, observamos que hay dos opciones, una versión multijugador que involucrará a ambos jugadores y una versión contra la CPU. Tanto el TIC-TAC-TOE como el PIEDRA-PAPEL-TIJERA poseen cada una dos funciones dedicadas respectivamente a abrir el juego en modo multijugador o en modo solitario contra la CPU. Tras abrirlo, se ejecutará la función correspondiente al modo del juego. La función del modo multijugador tiene los mismos elementos tanto para el jugador 1 como para el jugador 2, mientras que la función del modo CPU está realizada específicamente con dos elementos imprescindibles: la librería time.h y el comando srand(time(NULL)), el cual hace que los movimientos que haga la CPU sean aleatorios.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-burgoboy/blob/master/4.jpeg)
 
-asdf
+El juego en sí está hecho partiendo de la base de que hay un tablero realizado con una matriz 3x3 al cual se le pasan los datos que recoge el teclado sobre los movimientos que haga el usuario. Para ello, se han creado también funciones específicas que indican los 8 posibles casos de hacer 3 en raya en el juego (realizado mediante bucles if que van recorriendo las posiciones de la matriz tablero y recogen los casos en los que hay 3 en raya). También hay funciones creadas para determinar si una ficha ya ha sido colocada en un lugar determinado para que el usuario pueda colocar correctamente la ficha (realizado con comparaciones de las posiciones de la matriz dentro de un bucle if).
 ***
