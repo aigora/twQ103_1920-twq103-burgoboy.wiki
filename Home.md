@@ -60,7 +60,7 @@ Ahora vayamos al último juego, ADIVINAR UN NÚMERO. En comparación a los dos a
 
 ![](https://github.com/aigora/twQ103_1920-twq103-burgoboy/blob/master/8.jpeg)
 
-asdf
+Puede que el juego parezca muy difícil de realizar, pero en realidad son solamente 25 líneas de código. El juego se basa en que la CPU adivina un número del 1 al 100 que ha pensado el usuario. Para ello, el programa imprime por pantalla listas de números aleatorias que van del 1 al 100 (pone números distintos cada tanda) y, mientras el usuario va descartando listas de números, el programa va guardando en la memoria las listas en las que se incluye dicho número. Finalmente, tras observar los datos que ha guardado en la memoria, el programa observa cuál es el número estimado y lo imprime por pantalla.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-burgoboy/blob/master/9.jpeg)
 
