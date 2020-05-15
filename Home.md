@@ -56,6 +56,12 @@ En esencia, el juego consta de una serie de comparativas if-elseif-else que dete
 
 ![](https://github.com/aigora/twQ103_1920-twq103-burgoboy/blob/master/7.jpeg)
 
-Ahora vayamos al último juego, ADIVINAR UN NÚMERO.
+Ahora vayamos al último juego, ADIVINAR UN NÚMERO. En comparación a los dos anteriores, este juego sólo posee un modo de juego usuario Vs CPU, ya que sería demasiado complejo hacer una versión multijugador de este juego (además de que la probabilidad de acertar un número del 1 al 100 entre ambos usuarios disminuiría de manera considerable).
+
+![]() foto juego menú
+
+asdf
+
+![]() foto juego ganado
 
 ***
