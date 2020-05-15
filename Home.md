@@ -25,8 +25,7 @@ Revive esos maravillosos momentos de tu infancia junto a tu familia y déjate ll
 
 
 ***
-
-asdf
+![](https://github.com/aigora/twQ103_1920-twq103-burgoboy/blob/master/Untitled%20Document%20(4).png)
 
 ### _FUNCIONAMIENTO DEL PROGRAMA_
 
