@@ -51,11 +51,11 @@ El juego en sí está hecho partiendo de la base de que hay un tablero realizado
 
 Ahora vayamos al siguiente caso, el PIEDRA-PAPEL TIJERA. Al igual que en el juego anterior, presenta la doble opción multijugador o CPU, es decir, tendrá dos funciones distintas para cada modo de juego.También posee el comando srand(time(NULL)), el cual está destinado en este caso a hacer que la CPU escoja una opción determinada de las 3 que hay (piedra, papel o tijeras).
 
-![]() Foto juego menú
+![](https://github.com/aigora/twQ103_1920-twq103-burgoboy/blob/master/6.jpeg)
 
 En esencia, el juego consta de una serie de comparativas if-elseif-else que determinan los posibles casos de victoria o derrota dependiendo de lo que haya escogido el usuario/s y la CPU. También consta de un marcador que, tras reconocer un caso de victoria por parte de un jugador, incrementará su valor mediante un ++ y mostrando su valor actual por pantalla. Debido a que el juego se hace demasiado corto, se ha incluido un bucle do-while que pregunta al usuario si desea realizar otra partida. Cuando se reconoce un caso, el programa devuelve un valor entero que está asociado a victoria/empate/derrota respectivamente y, tras esto, se muestra por pantalla un mensaje de victoria/empate/derrota asociado, al igual que antes, a la estructura del nombre de el usuario/s que haya jugado la partida
 
-![]() Foto juego victoria
+![](https://github.com/aigora/twQ103_1920-twq103-burgoboy/blob/master/7.jpeg)
 
 Ahora vayamos al último juego, ADIVINAR UN NÚMERO.
 
