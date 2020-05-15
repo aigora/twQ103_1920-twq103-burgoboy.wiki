@@ -39,4 +39,8 @@ Veamos el siguiente caso para el juego del TIC-TAC-TOE (tres en raya). Al escoge
 ![](https://github.com/aigora/twQ103_1920-twq103-burgoboy/blob/master/4.jpeg)
 
 El juego en sí está hecho partiendo de la base de que hay un tablero realizado con una matriz 3x3 al cual se le pasan los datos que recoge el teclado sobre los movimientos que haga el usuario. Para ello, se han creado también funciones específicas que indican los 8 posibles casos de hacer 3 en raya en el juego (realizado mediante bucles if que van recorriendo las posiciones de la matriz tablero y recogen los casos en los que hay 3 en raya). También hay funciones creadas para determinar si una ficha ya ha sido colocada en un lugar determinado para que el usuario pueda colocar correctamente la ficha (realizado con comparaciones de las posiciones de la matriz dentro de un bucle if).
+
+![](https://github.com/aigora/twQ103_1920-twq103-burgoboy/blob/master/5.jpeg)
+
+Tras realizar dichas comprobaciones en los distintos casos de victoria, si el juego detecta que se cumple en alguno de los casos, emitirá un mensaje de victoria o derrota asociado a la estructura con el nombre del usuario/s que hayan jugado la partida.
 ***
