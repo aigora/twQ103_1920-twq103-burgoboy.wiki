@@ -21,9 +21,22 @@ asdf
 
 asdf
 
-### Aquí la descripción de lo que realiza el programa
+### _FUNCIONAMIENTO DEL PROGRAMA_
 
 ***
+![](https://github.com/aigora/twQ103_1920-twq103-burgoboy/blob/master/1.jpeg)
+
+asdf
+
+![](https://github.com/aigora/twQ103_1920-twq103-burgoboy/blob/master/2.jpeg)
+
+asdf
+
+![](https://github.com/aigora/twQ103_1920-twq103-burgoboy/blob/master/3.jpeg)
+
+asdf
+
+![](https://github.com/aigora/twQ103_1920-twq103-burgoboy/blob/master/4.jpeg)
 
 asdf
 ***
