@@ -6,15 +6,20 @@
 
 ***
 CHINTENDO ZII es lo último en tecnología de entretenimiento. Esta nueva consola virtual original de BURGOBOY nos devuelve los juegos clásicos de recreativas con nada menos que tres juegos que harán emocionar a los mas nostálgicos amantes de los videojuegos. 
+
+
 Su nuevo sistema de optimización del rendimiento y la jugabilidad junto a la magia de los mejores juegos clásicos remasterizados harán que desees tener una de estas maravillas en tu colección. 
 
 
 ### _¿POR QUÉ DESCARGAR BURGOBOY?_
 
 ***
-¿Por qué necesitas a CHINTENDO ZII en tu vida? Esta nueva consola virtual revoluciona la forma de jugar a videojuegos convencional, ya que puedes llevarte nuestra consola a donde quieras debido a que está programada de forma que cualquier persona pueda usarla en cualquier plataforma, ya sea en tu ordenador o smartphone. Revive esos maravillosos momentos de tu infancia junto a tu familia y déjate llevar por la diversión de una selección de los mejores juegos como el TIC TAC TOE, echa por nuestros nuestros mayores expertos en el mundo de los videojuegos.
+¿Por qué necesitas a CHINTENDO ZII en tu vida? Esta nueva consola virtual revoluciona la forma de jugar a videojuegos convencional, ya que puedes llevarte nuestra consola a donde quieras debido a que está programada de forma que cualquier persona pueda usarla en cualquier plataforma, ya sea en tu ordenador o smartphone.
 
-asdf
+
+Revive esos maravillosos momentos de tu infancia junto a tu familia y déjate llevar por la diversión de una selección de los mejores juegos como el TIC TAC TOE, echa por nuestros nuestros mayores expertos en el mundo de los videojuegos.
+
+
 
 ### _DIAGRAMA DE FLUJO DE LOS PROCESOS REALIZADOS POR EL PROGRAMA_
 
