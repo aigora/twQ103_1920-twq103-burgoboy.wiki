@@ -64,4 +64,7 @@ Puede que el juego parezca muy difícil de realizar, pero en realidad son solame
 
 ![](https://github.com/aigora/twQ103_1920-twq103-burgoboy/blob/master/9.jpeg)
 
+Por último, vamos a hablar de la última opción del menú, SALIR Y GUARDAR. 
+Después de haber jugado a uno o varios juegos, el usuario tiene la opción de salir del programa y guardar los nombres que ha usado durante sus partidas. Para ello, al principio del todo (en las primeras líneas del int main) se llama a un puntero de tipo fichero de datos de la forma FILE *archivo. Después, se coloca en modo read el fichero nuevo que se va a generar para que se puedan leer los datos en él. Si no hubiera datos (o, en su defecto, no los reconociera), el programa vuelve al inicio, tal y como muestra el diagrama de flujo. Cuando reconoce los datos en modo read (y tras cerrar el archivo), se pasa un fscanf de las estructura con los nombres de los usuarios que se han pedido anteriormente. Después, en la opción salir, se vuelve a abrir el archivo. Sin embargo, esta vez se abre en modo write para que podamos escribir/sobreescribir los datos con los nombres de los usuarios que han jugado. Finalmente, tras escribir en el fichero de datos, se cierra éste para evitar posibles errores y pérdidas de datos.
+
 ***
